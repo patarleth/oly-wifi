@@ -2,6 +2,11 @@ import OlympusCamera from './components/OlympusCamera.js'
 import * as fs from 'fs';
 
 const olympusCamera = new OlympusCamera()
+
+olympusCamera.caminfoJSON().then( infoObj => {
+    const info = JSON.stringify(infoObj, null, 2)
+    console.log( `camera info as JSON\n${info}`) })
+
 /*
 olympusCamera.imglist_paths().then( images => {
     images.forEach(element => { console.log(element) }) })
@@ -31,11 +36,6 @@ olympusCamera.resizeimg('/DCIM/100OLYMP/P8023410.JPG', 1024).then( arrayBuffer =
 */
 /*
 olympusCamera.caminfo().then( info => { console.log( `camera info \n${info}`) })
-*/
-/*
-olympusCamera.caminfoJSON().then( infoObj => {
-    const info = JSON.stringify(infoObj, null, 2)
-    console.log( `camera info as JSON\n${info}`) })
 */
 /*
 olympusCamera.thumbnail('/DCIM/100OLYMP/P8023410.JPG').then( arrayBuffer => {
