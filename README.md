@@ -16,8 +16,8 @@ Yes this is terrible code without tests. Wrote it to play with the cams server :
 <MISOAExpComp>available</MISOAExpComp>
 <HighResolutionSoundPlay>notavailable</HighResolutionSoundPlay>
 <SerialNumberList>
-<Serial1>BJ8A01601</Serial1>
-<Serial2>03GG31265</Serial2>
+<Serial1>BJ8XXXXXX</Serial1>
+<Serial2>03GXXXXXX</Serial2>
 </SerialNumberList>
 <GetImageScreennailSupport>available</GetImageScreennailSupport>
 <GetRawImageSupport>available</GetRawImageSupport>
